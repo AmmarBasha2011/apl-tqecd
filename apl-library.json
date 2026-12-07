@@ -1,0 +1,20 @@
+{
+  "name": "tqecd",
+  "package": "tqecd",
+  "version": "1.0.0",
+  "title": "مكتبة tqecd — مكتبة tqecd للغة APL للغة APL",
+  "description": "مكتبة tqecd للغة APL. كلمات عربية للغة APL تلف حزمة tqecd.",
+  "entry": "tqecd_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tqecd"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tqecd"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tqecd"
+}
